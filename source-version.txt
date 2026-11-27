@@ -1,3 +1,3 @@
 Source repository: JunXu-EMSLab/JunXu-EMSLab-emslab-website
-Source commit: d70a89651a5f440f6f5032b69223a19a2e1dc733
+Source commit: 35d86af5baa0182a8bda2bec8215c3960d903314
 Built and validated: 2026-11-27
